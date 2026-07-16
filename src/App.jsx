@@ -1,53 +1,95 @@
 import { useState } from "react";
+
+import Sidebar from "./components/Sidebar";
+import StatCard from "./components/StatCard";
+import LearnerTable from "./components/LearnerTable";
+import EngagementChart from "./components/EngagementChart";
+import RiskChart from "./components/RiskChart";
+import Nudges from "./components/Nudges";
+import TopBar from "./components/TopBar";
+
 import "./App.css";
 
+
 function App() {
-  const [count, setCount] = useState(0);
-  const [name, setName] = useState("");
+
+  const [search, setSearch] = useState("");
+
 
   return (
-    <div>
-      <h1>My First React App</h1>
+    <div className="app">
 
-      <p>
-        Hello! My name is Najuu. I am learning React and building my first
-        React application.
-      </p>
+      <Sidebar />
 
-      <h2>Counter: {count}</h2>
 
-      <button onClick={() => setCount(count + 1)}>
-        Increase
-      </button>
+      <main className="content">
 
-      <button onClick={() => setCount(count - 1)}>
-        Decrease
-      </button>
+        <TopBar 
+          search={search}
+          setSearch={setSearch}
+        />
 
-      <button onClick={() => setCount(0)}>
-        Reset
-      </button>
 
-      <p>
-        {count % 2 === 0 ? "Even Number" : "Odd Number"}
-      </p>
+        <div className="stats-container">
 
-      <h2>Enter your name</h2>
+          <StatCard
+            title="At-risk learners"
+            value="48"
+            description="+12 today"
+            icon="⚠️"
+            iconColor="#FEE2E2"
+          />
 
-      <input
-        type="text"
-        placeholder="Enter your name"
-        value={name}
-        onChange={(e) => setName(e.target.value)}
-      />
 
-      {name && (
-        <p>
-          Hello, {name}! Welcome to my React app.
-        </p>
-      )}
+          <StatCard
+            title="Returned in 48 hrs"
+            value="14"
+            description="29% success rate"
+            icon="👥"
+            iconColor="#DBEAFE"
+          />
+
+
+          <StatCard
+            title="Weekly logins"
+            value="+15%"
+            description="Compared to last week"
+            icon="📈"
+            iconColor="#DCFCE7"
+          />
+
+
+          <StatCard
+            title="Admin review time"
+            value="3 min"
+            description="Average"
+            icon="⏱️"
+            iconColor="#FEF3C7"
+          />
+
+        </div>
+
+
+        <LearnerTable search={search} />
+
+
+        <div className="charts-container">
+
+          <EngagementChart />
+
+          <RiskChart />
+
+        </div>
+
+
+        <Nudges />
+
+
+      </main>
+
     </div>
   );
 }
+
 
 export default App;

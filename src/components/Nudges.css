@@ -1,0 +1,63 @@
+.nudges-card {
+  background: white;
+  margin-top: 30px;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+.nudges-header h2 {
+  color: #081c4d;
+  margin-bottom: 5px;
+}
+
+
+.nudges-header p {
+  color: #64748b;
+}
+
+
+.nudge-item {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+
+.nudge-item h3 {
+  margin: 0;
+  color: #081c4d;
+}
+
+
+.nudge-item p {
+  margin-top: 5px;
+  color: #64748b;
+}
+
+
+.nudge-item button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+
+.nudge-item button:hover {
+  background: #1d4ed8;
+}
+
+
+.nudge-item button.sent {
+  background: #16a34a;
+  cursor: default;
+}

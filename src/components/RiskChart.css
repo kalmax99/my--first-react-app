@@ -1,0 +1,22 @@
+.risk-chart-card {
+
+  background: white;
+
+  margin-top: 30px;
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+}
+
+
+.risk-chart-card h2 {
+
+  color: #081c4d;
+
+  margin-bottom: 20px;
+
+}

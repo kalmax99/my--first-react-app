@@ -1,0 +1,73 @@
+.table-card {
+  background: white;
+  margin-top: 30px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+
+.table-card h2 {
+  color: #081c4d;
+  margin-bottom: 20px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+
+th {
+  text-align: left;
+  padding: 15px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+
+td {
+  padding: 15px;
+  border-top: 1px solid #e5e7eb;
+}
+
+
+.risk {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+
+.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+
+.medium {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+
+.low {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+button:hover {
+  opacity: 0.85;
+}
